@@ -1,0 +1,25 @@
+/* Admin Dashboard specific styles */
+.admin-card {
+    background: white;
+    border-radius: 28px;
+    padding: 28px;
+    border: 1px solid #eaf0f3;
+  }
+  
+  .admin-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 32px;
+  }
+  
+  .admin-metric {
+    background: #f3f9fd;
+    border-radius: 20px;
+    padding: 20px;
+  }
+  
+  .manager-name {
+    font-weight: 600;
+    color: #1a3a2f;
+  }

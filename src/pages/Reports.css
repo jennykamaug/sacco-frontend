@@ -1,0 +1,82 @@
+.reports-section {
+    background: white;
+    border-radius: 24px;
+    padding: 28px;
+    border: 1px solid #d9e8e2;
+    margin-bottom: 24px;
+  }
+  
+  .section-title {
+    color: #1a3a2f;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e0f0e9;
+  }
+  
+  .reports-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .report-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: #f9fdfb;
+    border-radius: 16px;
+    border: 1px solid #e0f0e9;
+    transition: all 0.2s;
+  }
+  
+  .report-item:hover {
+    background: #f0f9f5;
+    border-color: #2e8b6c;
+  }
+  
+  .report-item span {
+    color: #1a3a2f;
+    font-size: 15px;
+    font-weight: 500;
+  }
+  
+  .download-btn {
+    background: #1a3a2f;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 40px;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .download-btn i {
+    font-size: 14px;
+  }
+  
+  .download-btn:hover {
+    background: #2e8b6c;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(46, 139, 108, 0.2);
+  }
+  
+  @media (max-width: 768px) {
+    .report-item {
+      flex-direction: column;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    
+    .download-btn {
+      width: 100%;
+      justify-content: center;
+    }
+  }
